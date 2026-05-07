@@ -1,0 +1,17 @@
+# Compiled binaries and build outputs
+main
+*.out
+*.exe
+*.o
+build/
+
+# macOS debug symbol bundles
+*.dSYM/
+*.dSYM
+
+# Text files generated or used during local runs
+*.txt
+
+# System files
+.DS_Store
+
