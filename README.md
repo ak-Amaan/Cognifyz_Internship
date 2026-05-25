@@ -12,6 +12,15 @@ This repository contains a collection of C++ programming tasks completed as part
 
 The projects are intentionally simple, clean, and practical, making this repository suitable as a fresher portfolio that demonstrates hands-on understanding of C++ basics and problem-solving.
 
+## 📌 Internship Outputs
+
+Each task folder includes:
+- main.cpp
+- README.md
+- output.png
+
+Output screenshots are attached in every project folder for demonstration and verification.
+
 ## 🏢 About Cognifyz Internship
 
 The Cognifyz internship program provides practical task-based learning opportunities for students and early-career developers. These assignments help participants apply programming concepts in real scenarios, build confidence with development workflows, and create presentable work for GitHub and resumes.
@@ -53,27 +62,41 @@ The Cognifyz internship program provides practical task-based learning opportuni
 Cognifyz_Internship/
 ├── Task1_StringReversal/
 │   ├── main.cpp
-│   └── README.md
+│   ├── README.md
+│   └── output.png
+│
 ├── Task2_Calculator/
 │   ├── main.cpp
-│   └── README.md
+│   ├── README.md
+│   └── output.png
+│
 ├── Task3_FibonacciSeries/
 │   ├── main.cpp
-│   └── README.md
+│   ├── README.md
+│   └── output.png
+│
 ├── Task5_FileCopy/
 │   ├── input.txt
 │   ├── output.txt
 │   ├── main.cpp
-│   └── README.md
+│   ├── README.md
+│   └── output.png
+│
 ├── Task6_PalindromeChecker/
 │   ├── main.cpp
-│   └── README.md
+│   ├── README.md
+│   └── output.png
+│
 ├── Task8_Sorting/
 │   ├── main.cpp
-│   └── README.md
+│   ├── README.md
+│   └── output.png
+│
 ├── Task10_InventoryManagement/
 │   ├── main.cpp
-│   └── README.md
+│   ├── README.md
+│   └── output.png
+│
 └── README.md
 ```
 
