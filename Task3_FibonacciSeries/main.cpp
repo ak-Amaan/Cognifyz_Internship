@@ -19,8 +19,9 @@ void fibonacciSeries(int k){
 int main(){
 
     int k;
-    cout<<"Enter the number elements in series: ";
+    cout<<"Enter the number of elements in series: ";
     cin>>k;
     fibonacciSeries(k);
+    cout<<endl;
     return 0;
 }

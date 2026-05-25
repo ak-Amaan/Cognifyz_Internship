@@ -25,6 +25,6 @@ int main(){
     if(isPalindrome(str))
         cout<<"Palindrome"<<endl;
     else
-        cout<<"palindrome"<<endl;
+        cout<<"NOT A Palindrome"<<endl;
     return 0;
 }
